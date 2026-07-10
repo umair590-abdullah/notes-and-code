@@ -1,0 +1,190 @@
+body{
+    font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background:linear-gradient(to right,#eef2f3,#d9e4f5);
+    margin:0;
+    color:#333;
+}
+
+/* Header */
+
+header{
+    background:#0d6efd;
+    padding:20px;
+    text-align:center;
+    color:white;
+    box-shadow:0 3px 10px rgba(0,0,0,0.3);
+}
+
+header h1{
+    margin:0;
+    font-size:40px;
+}
+
+header p{
+    font-size:18px;
+}
+
+/* Navigation */
+
+nav{
+    margin-top:20px;
+}
+
+nav a{
+    color:white;
+    text-decoration:none;
+    margin:8px;
+    padding:10px 15px;
+    border-radius:20px;
+    transition:.3s;
+    font-weight:bold;
+}
+
+nav a:hover{
+    background:white;
+    color:#0d6efd;
+}
+
+/* Sections */
+
+section{
+    width:85%;
+    margin:30px auto;
+    background:white;
+    padding:25px;
+    border-radius:12px;
+    box-shadow:0 5px 15px rgba(0,0,0,.15);
+}
+
+section h2{
+    color:#0d6efd;
+    border-bottom:3px solid #0d6efd;
+    padding-bottom:8px;
+}
+
+/* Cards */
+
+.card{
+    background:#f8f9fa;
+    padding:20px;
+    margin:20px 0;
+    border-left:6px solid #0d6efd;
+    border-radius:10px;
+    box-shadow:0 3px 8px rgba(0,0,0,.1);
+    transition:.3s;
+}
+
+.card:hover{
+    transform:translateY(-5px);
+}
+
+/* Skills */
+
+.skill{
+    margin:20px 0;
+    font-weight:bold;
+}
+
+.bar{
+    background:#ddd;
+    height:22px;
+    border-radius:30px;
+    overflow:hidden;
+    margin-top:5px;
+}
+
+.fill{
+    background:linear-gradient(to right,#0d6efd,#00c6ff);
+    height:22px;
+    border-radius:30px;
+}
+
+/* Lists */
+
+ul{
+    padding-left:20px;
+}
+
+li{
+    margin:8px 0;
+}
+
+/* Contact Form */
+
+input,
+textarea{
+    width:100%;
+    padding:12px;
+    margin:10px 0;
+    border:1px solid #bbb;
+    border-radius:8px;
+    font-size:15px;
+}
+
+textarea{
+    height:120px;
+    resize:none;
+}
+
+button{
+    background:#0d6efd;
+    color:white;
+    padding:12px 25px;
+    border:none;
+    border-radius:8px;
+    font-size:16px;
+    cursor:pointer;
+    transition:.3s;
+}
+
+button:hover{
+    background:#084298;
+}
+
+/* Links */
+
+a{
+    color:#0d6efd;
+}
+
+a:hover{
+    text-decoration:underline;
+}
+
+/* Top Button */
+
+#topBtn{
+    position:fixed;
+    bottom:20px;
+    right:20px;
+    display:none;
+    background:#0d6efd;
+    color:white;
+    padding:12px 18px;
+    border-radius:50%;
+    font-weight:bold;
+    box-shadow:0 0 10px rgba(0,0,0,.3);
+}
+
+#topBtn:hover{
+    background:#084298;
+}
+
+/* Responsive */
+
+@media(max-width:768px){
+
+section{
+    width:95%;
+}
+
+nav a{
+    display:inline-block;
+    margin:5px;
+}
+
+header h1{
+    font-size:30px;
+}
+
+}
